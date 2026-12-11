@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restart Required to Update: The Honest One-Line Popup</title>
+<style>
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #1f2937;
+    color: #111827;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .dialog {
+    width: min(520px, 90vw);
+    background: #f9fafb;
+    border-radius: 12px;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+    overflow: hidden;
+  }
+  .titlebar {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    background: #e5e7eb;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #374151;
+  }
+  .dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+  }
+  .dot.red { background: #ef4444; }
+  .dot.yellow { background: #f59e0b; }
+  .dot.green { background: #22c55e; }
+  .body {
+    padding: 1.5rem 1.5rem 1rem;
+  }
+  .body h1 {
+    margin: 0 0 0.75rem;
+    font-size: 1.125rem;
+  }
+  .body blockquote {
+    margin: 0;
+    font-size: 1.05rem;
+    line-height: 1.6;
+  }
+  .buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    padding: 1rem 1.5rem 1.25rem;
+  }
+  .buttons span {
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    border: 1px solid #d1d5db;
+    background: #ffffff;
+    color: #374151;
+  }
+  .buttons span.primary {
+    background: #2563eb;
+    border-color: #2563eb;
+    color: #ffffff;
+  }
+  p.note {
+    margin: 0;
+    padding: 0 1.5rem 1.25rem;
+    font-size: 0.8rem;
+    color: #6b7280;
+  }
+  p.note code {
+    background: #e5e7eb;
+    padding: 0.1rem 0.35rem;
+    border-radius: 4px;
+  }
+</style>
+</head>
+<body>
+<div class="dialog" role="dialog" aria-label="Restart Required to Install Updates">
+  <div class="titlebar">
+    <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+    &nbsp;Software Update
+  </div>
+  <div class="body">
+    <h1>Restart Required to Install Updates</h1>
+    <blockquote>
+      Restart required to install updates. Your 40 unsaved tabs
+      will not survive &mdash; including the one you actually needed,
+      which you will only remember the second it&rsquo;s gone.
+    </blockquote>
+  </div>
+  <div class="buttons">
+    <span>Remind Me Later</span>
+    <span class="primary">Restart Now</span>
+  </div>
+  <p class="note">Run <code>python3 main.py</code> to see the popup say it
+  itself. One line, every time &mdash; deterministic, no randomness,
+  no network. There is no third button, and &ldquo;later&rdquo; is a lie
+  you tell yourself.</p>
+</div>
+</body>
+</html>
